@@ -1,1 +1,2 @@
 - 2020-09-17: Update .gitignore
+- 2020-10-10: Add type hints
